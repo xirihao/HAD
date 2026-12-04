@@ -1,6 +1,6 @@
 # [AAAI 2027] History-Aware Adaptive Descent for Domain Incremental Dataset Distillation
 
-The [supplementary material (PDF)](HAD_Supplementary_Material.pdf) provides detailed mathematical derivations and additional visualizations.
+**The [supplementary material (PDF)](HAD_Supplementary_Material.pdf) provides detailed mathematical derivations and additional visualizations.**
 
 ## Installation
 
