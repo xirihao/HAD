@@ -65,7 +65,7 @@ If you find our code useful for your research, please cite our paper.
 ```bibtex
 @inproceedings{shi2027had,
   title={History-Aware Adaptive Descent for Domain Incremental Dataset Distillation},
-  author={Shi, Haozhi and Xie, Weiying and Zhang, Xin and Jia, Yuqi and Chen, Xiaoyu},
+  author={Haozhi Shi and Weiying Xie and Xin Zhang and Yuqi Jia and Xiaoyu Chen},
   booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
   year={2027}
 }
