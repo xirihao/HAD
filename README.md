@@ -60,13 +60,13 @@ Our code is built upon [M3D](https://github.com/Hansong-Zhang/M3D) and [DIDD-ASU
 
 ## Citation
 
-If you find our code useful for your research, please cite our paper.
+If you find our work useful in your research, please consider citing:
 
 ```bibtex
 @inproceedings{shi2027had,
   title={History-Aware Adaptive Descent for Domain Incremental Dataset Distillation},
-  author={Haozhi Shi and Weiying Xie and Xin Zhang and Yuqi Jia and Xiaoyu Chen},
-  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  author={Shi, Haozhi and Xie, Weiying and Zhang, Xin and Jia, Yuqi and Chen, Xiaoyu},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
   year={2027}
 }
 ```
