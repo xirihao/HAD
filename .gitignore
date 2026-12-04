@@ -1,0 +1,28 @@
+# Local data and generated run artifacts
+/data/
+/outputs/
+/logs/
+/wandb/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.zip
+*.tar
+*.gz
+*.log
+
+# Python and editor state
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
